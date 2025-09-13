@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>audio</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      font-family: monospace;
+      color: white;
+    }
+
+    #editor {
+      height: 70vh;
+      width: 100vw;
+    }
+
+    #opt {
+      height: 10vh;
+      width: 100vw;
+    }
+  </style>
+  <script src="lib/ace.min.js"></script>
+  <script src="lib/lame.min.js"></script>
+  <script src="index.js"></script>
+</head>
+
+<body>
+  <div id="editor"></div>
+  <div id="opt">
+    rate: <input id="rate" type="number" value="44100" disabled>,
+    length (secs): <input id="len" type="number" value="4">
+    <span style="float:right">
+      <input type="checkbox" id="auto" checked="true">autoplay
+      <button onclick="play()">play</button>
+      <button onclick="save()">save audio</button>
+    </span>
+  </div>
+  TODO: add visualizer
+</body>
+
+</html>
